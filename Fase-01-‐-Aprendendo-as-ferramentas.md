@@ -1,5 +1,3 @@
-# Fase 01 - Capacitação dos voluntários e manuseio das ferramentas Mathworks
-
 Durante a primeira etapa do projeto, o objetivo a ser alcançado é a capacitação dos voluntários em relação às ferramentas que serão utilizadas durante todas as outras etapas subsequentes. MATLAB & Simulink é uma das ferramentas mais poderosas para realizar simulações de minidrones, em grande parte pela sua facilidade de aprendizado, bem como pela quantidade de materiais disponíveis para serem adaptados e utilizados nos estudos sobre robótica aérea.
 
 ## Atividade 01
