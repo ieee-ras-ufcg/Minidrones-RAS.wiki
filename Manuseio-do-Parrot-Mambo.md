@@ -14,7 +14,7 @@ Antes de entender como controlar e modelar o minidrone, é necessário copreeend
 * **Estabilização Horizontal:** Sensor de câmera.
 * **Medição de Velocidade (MODO QUAD):** Câmera vertical de 60 FPS.
 * **Peso:** 63 g (sem protetores ou acessórios).
-* **SDK:** Sistema operacional Linux. SDK disponível em [Parrot.com](https://www.parrot.com/en).
+* **SDK:** Sistema operacional Linux. SDK disponível em _[Parrot.com](https://www.parrot.com/en)_.
 
 # FreeFlight Mini
-A primeira atividade que deve-se realizar quando estiver iniciando o uso de minidrones é aprender como controlar eles da maneira mais fácil possível para uma atividade lúdica e instigante. Para isso, é necessário instalar o aplicativo **FreeFlight Mini** para poder controlar o drone via bluetooth e realizar os comandos pelo próprio celular. Nesse aplicativo, é possível realizar a movimentação do VANT, capturar fotos com a câmera do minidrone, fazer manobras, entre outras funcionalidades. Esse processo pode ser evidenciado em [Parrot Minidrones - MAMBO - Tutorial #3: Tips & Tricks](https://www.youtube.com/watch?v=49d7OvWrJMc).
+A primeira atividade que deve-se realizar quando estiver iniciando o uso de minidrones é aprender como controlar eles da maneira mais fácil possível para uma atividade lúdica e instigante. Para isso, é necessário instalar o aplicativo **FreeFlight Mini** para poder controlar o drone via bluetooth e realizar os comandos pelo próprio celular. Nesse aplicativo, é possível realizar a movimentação do VANT, capturar fotos com a câmera do minidrone, fazer manobras, entre outras funcionalidades. Esse processo pode ser evidenciado em_ [Parrot Minidrones - MAMBO - Tutorial #3: Tips & Tricks](https://www.youtube.com/watch?v=49d7OvWrJMc)_.
