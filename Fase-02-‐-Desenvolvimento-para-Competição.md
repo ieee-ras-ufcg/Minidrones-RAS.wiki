@@ -22,9 +22,9 @@ A tarefa será considerada cumprida quando o voluntário apresentar um relatóri
 - [Documentação Simulink Support Package for Parrot Minidrones](https://www.mathworks.com/help/simulink/supportpkg-parrot.html)
 - [Programming Drones with Simulink](https://www.mathworks.com/videos/programming-drones-with-simulink-1513024653640.html)
 
-### Lucas - Competição
-1. Entender o funcionamento da competição e as guidelines
-2. Auxiliar Nyelton na elaboração do guia de uso das ferramentas
+### Larissa - Competição
+1. Completar os curso Computer Vision and Image Processing Onramp
+2. Entender o funcionamento da competição e as guidelines
 
 A tarefa será considerada cumprida quando o voluntário apresentar um relatório contendo um resumo sobre as regras da competição e apresentar como deve ser os próximos passos do projeto para atingir o objetivo final
 
@@ -33,20 +33,13 @@ A tarefa será considerada cumprida quando o voluntário apresentar um relatóri
 - [Global Drone Student Challenge Guidelines](https://www.mathworks.com/content/dam/mathworks/mathworks-dot-com/academia/student-competitions/minidrone-competition/global-minidrone-student-challenge/mathworks-global-drone-student-challenge-rules-guidelines.pdf)
 - [MathWorks Minidrone Competition Video Series](https://www.mathworks.com/academia/students/competitions/minidrones/global-drone-student-challenge.html)
 
-### Larissa - Visão Computacional
-1. Completar os curso Computer Vision and Image Processing Onramp
-2. Entender o workflow dos projetos de visão computacional utilizando Matlab
-3. Investigar as toolboxes de processamento de imagem e suas capacidades
-
-A tarefa será considerada cumprida quando o voluntário apresentar um relatório contendo o fluxo de trabalho de projetos utilizando visão computacional com MATLAB & Simulink
-
 ### Pablo - Visão Computacional
 1. Completar os curso Computer Vision and Image Processing Onramp
-2. Como é possível embarcar algoritmos de visão computacional dentro do minidrone Parrot
+2. Entender o workflow dos projetos de visão computacional utilizando Matlab
 3. Conseguir utilizar o app de geração de pistas para o drone
 4. Investigar técnicas de visual line-follower com drones para implementarmos 
 
-A tarefa será considerada cumprida quando o voluntário apresentar um relatório explicando como é feito o visual line-follower e como utilzar o app de geração de pistas para competição
+A tarefa será considerada cumprida quando o voluntário apresentar um relatório contendo o fluxo de trabalho de projetos utilizando visão computacional com MATLAB & Simulink e um relatório explicando como é feito o visual line-follower utilzando o app de geração de pistas para competição.
 
 **Material para guiar atividades**
 - [Image Classification Using Parrot FPV Drones](https://www.mathworks.com/help/matlab/supportpkg/image-classification-using-parrot-drones-example.html)
