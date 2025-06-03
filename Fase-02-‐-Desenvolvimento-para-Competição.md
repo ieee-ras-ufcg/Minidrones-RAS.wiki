@@ -1,6 +1,6 @@
 Finalizada a primeira atividade de capacitação, espera-se que os voluntários estejam familiarizados com as ferramentas do Mathworks e sejam capazes de desenvolver os primeiros programas em Matlab e criar simulações dos modelos utilizando Simulink. A partir disto, pode-se adentrar na fase de conhecimento sobre a competição de [Minidrones Mathworks](https://www.mathworks.com/academia/students/competitions/minidrones.html) e de desenvolvimento de algoritmos para rastreio de trajetória utilizando visão computacional. 
 
-## Atividade 01 - 08/04 a 10/04
+## Atividade 01 - 08/04 a 10/06
 Busca-se com esta primeira atividade que os voluntários deem os seus primeiros passos no caminho do desenvolvimento do algoritmo para competição. Para isso, eles devem:
 - Entender como a competição funciona
 - Manusear o ferramental disponibilizado
